@@ -37,8 +37,8 @@ and how to run it. It is for repository READMEs, not GitHub profile pages.
 You'll need [Claude Code](https://code.claude.com/docs) and Python 3.8+.
 
 ```bash
-git clone https://github.com/Pratyushm982/repo-readme.git
-cd repo-readme
+git clone https://github.com/Pratyushm982/repo-readme_claude-skill.git
+cd repo-readme_claude-skill
 
 # Windows (PowerShell)
 Copy-Item -Recurse repo-readme "$HOME\.claude\skills\repo-readme"
@@ -60,7 +60,7 @@ Add anything you want included in the same message: a description, image paths, 
 ## Project Structure
 
 ```
-repo-readme/
+repo-readme_claude-skill/
 ├── repo-readme/              # the skill (copy this folder)
 │   ├── SKILL.md              # instructions Claude follows
 │   ├── scripts/

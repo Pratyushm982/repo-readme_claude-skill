@@ -1,4 +1,4 @@
-<!-- A finished README in the default layout, from https://github.com/Pratyushm982/openmanipulator-project (shortened).
+<!-- A finished README in the default layout, from https://github.com/Pratyushm982/openmanipulator-x-digital-twin (shortened).
      Image and file paths belong to that repository. -->
 
 <h1 align="center">OPEN-X Control</h1>
@@ -45,8 +45,8 @@ simulation is the same code that drives the hardware.
 You'll need [Git](https://git-scm.com) and [Python 3.12+](https://www.python.org/downloads/).
 
 ```bash
-git clone https://github.com/Pratyushm982/openmanipulator-project.git
-cd openmanipulator-project
+git clone https://github.com/Pratyushm982/openmanipulator-x-digital-twin.git
+cd openmanipulator-x-digital-twin
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 # source .venv/bin/activate     # Linux / macOS
@@ -57,7 +57,7 @@ python -m our_project.main
 ## Project Structure
 
 ```
-openmanipulator-project/
+openmanipulator-x-digital-twin/
 ├── our_project/
 │   ├── main.py        # entry point
 │   ├── core/          # kinematics, motion, tasks
